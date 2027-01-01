@@ -1,7 +1,8 @@
 ---
 layout: page
-title: About
-permalink: /useful/
+title: resources
+permalink: /resources/
+published: false
 ---
 
 Replace this with a paragraph or two about yourself: what you studied, what
