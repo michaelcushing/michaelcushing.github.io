@@ -2,6 +2,7 @@
 layout: page
 title: About
 permalink: /research/
+published: false
 ---
 
 Replace this with a paragraph or two about yourself: what you studied, what
