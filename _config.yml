@@ -16,9 +16,9 @@ accent: "#9013fe"               # underlines and the full stop; any CSS colour
 nav:
   - { name: home,  link: / }
   - { name: about, link: /about/ }
-  - { name: group,  link: /group/ }
-  - { name: research,  link: /research/ }
-  - { name: useful,  link: /useful/ }
+  #- { name: group,  link: /group/ }
+  #- { name: research,  link: /research/ }
+  #- { name: useful,  link: /useful/ }
   - { name: cv,    link: /cv/ }
 
 # ---- NO NEED TO TOUCH BELOW ----------------------------------------
