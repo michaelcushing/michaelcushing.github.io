@@ -10,7 +10,7 @@ email: "michael.cushing@utoledo.edu"                       # shown publicly, so 
 linkedin: ""                    # full link
 bluesky: ""                     # full link
 
-accent: "#0E3386"               # underlines and the full stop; any CSS colour
+accent: "#00008B"               # underlines and the full stop; any CSS colour
 
 # The menu. Add, remove or reorder entries.
 nav:
