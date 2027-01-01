@@ -4,9 +4,6 @@ title: About
 permalink: /about/
 ---
 
-Replace this with a paragraph or two about yourself: what you studied, what
-you teach, and what you are curious about at the moment.
-
 ## Contact Information
 
 - Michael Cushing
