@@ -15,5 +15,4 @@ Office:  Ritter Observatory (RO) 1060
 419 530-2637
 
 ## About
-
-- I am a Professor in the [Department of Physics and Astronomy](https://www.utoledo.edu/nsm/physast/) at the [University of Toledo](https://www.utoledo.edu).  My research group focuses on the discovery and characterization of low-mass stars and brown dwarfs in the solar neighborhood using ground- and spaced-based telescopes and the development of the algorithms to both reduce and analyze these data.
+I am a Professor in the [Department of Physics and Astronomy](https://www.utoledo.edu/nsm/physast/) at the [University of Toledo](https://www.utoledo.edu).  My research group focuses on the discovery and characterization of low-mass stars and brown dwarfs in the solar neighborhood using ground- and spaced-based telescopes and the development of the algorithms to both reduce and analyze these data.
