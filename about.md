@@ -6,12 +6,13 @@ permalink: /about/
 
 ## Contact Information
 
-- Michael Cushing
-- University of Toledo
-- Department of Physics & Astronomy, MS 111
-- 2801 W. Bancroft St.
-- Toledo, OH 43606
-- 419 530-2637
+Michael Cushing
+University of Toledo
+Department of Physics & Astronomy, MS 111
+2801 W. Bancroft St.
+Toledo, OH 43606
+Office:  Ritter Observatory (RO) 1060
+419 530-2637
 
 ## About
 
