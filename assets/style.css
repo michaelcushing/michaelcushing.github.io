@@ -24,6 +24,7 @@ main { padding: 2.5rem 1.5rem 3rem; }
 .splash h1 a { text-underline-offset: .08em; }
 .dot { color: var(--accent); }
 .tagline { font-size: 2.25em; font-weight: 500; line-height: 1.25; letter-spacing: -.03em; max-width: 22em; margin: 1.5rem 0 0; }
+.intro { border-left: 4px solid var(--accent); padding-left: 1.5rem; }
 .icons { display: flex; align-items: center; gap: 1.25rem; margin: 1rem 0 0 -.8rem; min-height: 3rem; }
 .icons a { padding: .8rem; line-height: 0; }
 .icons .word { font-size: 1rem; line-height: 1.4rem; }
