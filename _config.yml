@@ -1,1 +1,27 @@
-remote_theme:
+# ---- EDIT THESE ----------------------------------------------------
+title: Your Name                # browser tab and search results
+first_name: Your Name           # the "Hi, I'm ___." on the home page
+tagline: An astrophysicist who teaches astronomy.
+description: The personal website of Your Name.
+
+# Icons on the home page. Leave one blank ("") to hide it.
+github: ""                      # your username only, e.g. octocat
+email: ""                       # shown publicly, so spammers can read it
+linkedin: ""                    # full link
+bluesky: ""                     # full link
+
+accent: "#9013fe"               # underlines and the full stop; any CSS colour
+
+# The menu. Add, remove or reorder entries.
+nav:
+  - { name: home,  link: / }
+  - { name: about, link: /about/ }
+  - { name: blog,  link: /blog/ }
+  - { name: cv,    link: /cv/ }
+
+# ---- NO NEED TO TOUCH BELOW ----------------------------------------
+permalink: /blog/:title/
+exclude: [README.md, LICENSE.txt]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }

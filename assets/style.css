@@ -1,0 +1,60 @@
+/* Look based on the Codex theme (MIT, see LICENSE.txt). */
+:root { --ink: #111; --grey: #717171; --line: #eee; --pale: #f7f7f7; }
+* { box-sizing: border-box; }
+html {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: var(--ink);
+  background: #fff;
+}
+body { margin: 0; }
+a { color: inherit; text-decoration-color: var(--accent); }
+a:hover { color: var(--accent); }
+
+/* Menu: a row on phones, a column on the left on wider screens */
+nav { padding: 1.5rem 1.5rem 0; }
+nav ul { display: flex; gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
+nav a { color: var(--grey); text-decoration: none; }
+nav a[aria-current] { color: var(--ink); }
+main { padding: 2.5rem 1.5rem 3rem; }
+
+/* Home */
+.splash { min-height: calc(100vh - 9rem); display: flex; flex-direction: column; justify-content: center; font-size: 14px; }
+.splash h1 { font-size: 3em; line-height: 1; letter-spacing: -.03em; margin: 0; }
+.splash h1 a { text-underline-offset: .08em; }
+.dot { color: var(--accent); }
+.tagline { font-size: 2.25em; font-weight: 500; line-height: 1.25; letter-spacing: -.03em; max-width: 22em; margin: 1.5rem 0 0; }
+.icons { display: flex; align-items: center; gap: 1.25rem; margin: 1rem 0 0 -.8rem; min-height: 3rem; }
+.icons a { padding: .8rem; line-height: 0; }
+.icons .word { font-size: 1rem; line-height: 1.4rem; }
+.icons svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Blog list */
+.posts { list-style: none; margin: 0; padding: 0; }
+.posts li { margin-bottom: 1.5rem; }
+.posts a { display: block; font-size: 1.414rem; font-weight: 500; line-height: 1.3; text-decoration: none; }
+time { color: var(--grey); font-size: .8rem; }
+
+/* Pages and posts */
+.text { max-width: 42rem; line-height: 1.6; overflow-wrap: break-word; }
+.text h1 { font-size: 2.1rem; line-height: 1.15; letter-spacing: -.02em; margin: 0 0 .25rem; }
+.text h2 { font-size: 1.414rem; margin: 2.25rem 0 0; }
+.text h3 { font-size: 1.18rem; margin: 1.75rem 0 0; }
+.text p, .text ul, .text ol, .text pre, .text table, .text blockquote { margin: 1.25rem 0 0; }
+.text img { max-width: 100%; height: auto; }
+.text blockquote { padding-left: 1rem; border-left: 3px solid var(--accent); }
+.text pre { background: var(--pale); padding: 1rem; overflow-x: auto; }
+.text code { font-size: .875em; background: var(--pale); padding: .1em .3em; }
+.text pre code { padding: 0; }
+.text table { border-collapse: collapse; display: block; overflow-x: auto; }
+.text th, .text td { border: 1px solid var(--line); padding: .5em 1em; text-align: left; }
+.text th { background: var(--pale); }
+mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
+
+@media (min-width: 800px) {
+  nav { position: fixed; top: 0; left: 0; width: 100px; padding: 3rem 0 0; text-align: right; }
+  nav ul { flex-direction: column; gap: 1.75rem; line-height: 1.5rem; }
+  main { padding: 3rem 1.5rem 3rem 158px; }
+  .splash { min-height: calc(100vh - 6rem); font-size: 18px; }
+}
+@media (min-width: 1400px) { html { font-size: 115%; } nav { width: 115px; } main { padding-left: 180px; } }

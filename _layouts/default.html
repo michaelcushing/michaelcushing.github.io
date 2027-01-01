@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <style>:root { --accent: {{ site.accent }}; }</style>
+  {% if page.math %}
+  <script>window.MathJax = { tex: { tags: 'ams' } };</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  {% endif %}
+</head>
+<body>
+  <nav aria-label="Main">
+    <ul>
+      {% for item in site.nav %}
+      <li><a href="{{ item.link | relative_url }}"{% if item.link == page.url %} aria-current="page"{% endif %}>{{ item.name }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  <main>
+    {{ content }}
+  </main>
+</body>
+</html>
