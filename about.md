@@ -13,7 +13,7 @@ Department of Physics & Astronomy, MS 111\
 2801 W. Bancroft St.\
 Toledo, OH 43606
 
-email:  michael.cushing [at] utoledo.edu
+email:  michael.cushing [at] utoledo.edu\
 Office:  Ritter Observatory (RO) 1060\
 Office Number: 419 530-2637
 
