@@ -1,7 +1,7 @@
 ---
 layout: page
 title: About
-permalink: /about/
+permalink: /research/
 ---
 
 Replace this with a paragraph or two about yourself: what you studied, what
