@@ -32,4 +32,4 @@ permalink: /cv/
   (2004-2005)
 
   ## Publications
-  [all refereed publications](https://scixplorer.org/user/libraries/C86757hRTWet-2AjWdP28g)
+  [all refereed publications](https://scixplorer.org/public-libraries/C86757hRTWet-2AjWdP28g)
