@@ -30,3 +30,6 @@ permalink: /cv/
   (2005-2007)
 - Spitzer Postdoctoral Fellowship, SETI Institute/NASA Ames Research Center\
   (2004-2005)
+
+  ## Publications
+- [all refereed publications](https://scixplorer.org/user/libraries/C86757hRTWet-2AjWdP28g)
